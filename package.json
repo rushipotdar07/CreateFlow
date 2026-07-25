@@ -1,0 +1,9 @@
+{
+  "name": "suvidhahq-marketing-site",
+  "version": "1.0.0",
+  "description": "SuvidhaHQ marketing site — hand-built static site, no framework",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "private": true
+}
